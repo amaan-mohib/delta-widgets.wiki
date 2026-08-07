@@ -1,1 +1,1 @@
-Please visit https://amaan-mohib.github.io/delta-widgets/
+Please visit https://docs.deltawidgets.com/
